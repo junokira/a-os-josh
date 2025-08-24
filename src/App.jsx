@@ -80,7 +80,7 @@ const MainUI = ({ onPhoneClick, onMessageClick, onMusicClick, onPhotosClick, onC
     const isDarkMode = theme === 'dark';
 
     return (
-        <div className={`relative w-full h-full text-white font-sans flex flex-col ${isDarkMode ? 'text-white' : 'text-slate-900'}`}>
+        <div className={`relative w-full h-full font-sans flex flex-col ${isDarkMode ? 'text-white' : 'text-slate-900'}`}>
             {/* Status Bar */}
             <div className={`sticky top-0 z-20 w-full p-6 pb-2 backdrop-blur-md ${isDarkMode ? 'bg-slate-900/30 text-gray-200' : 'bg-white/30 text-slate-900'}`}>
                 <div className="flex justify-between items-center text-lg">
@@ -1111,7 +1111,7 @@ const NotesApp = ({ onClose, theme }) => {
 // New Settings App Component (functional)
 const SettingsApp = ({ onClose, currentWallpaper, setWallpaper, theme, setTheme }) => {
     // Wallpapers are now just color codes
-    const wallpapers = ['#da4a44', '#111827', '#34d399', '#fcd34d'];
+    const wallpapers = ['#da4a44', '#111827', '#0982D1', '#F9E910'];
     const isDarkMode = theme === 'dark';
 
     return (
@@ -1235,9 +1235,9 @@ const App = () => {
     const wallpapers = {
         dark: '#111827',
         light: '#d1d5db',
-        custom1: '#da4a44',
-        custom2: '#34d399',
-        custom3: '#fcd34d'
+        red: '#da4a44',
+        blue: '#0982D1',
+        yellow: '#F9E910'
     };
     
     // Determine the initial wallpaper based on the theme
@@ -1323,7 +1323,7 @@ const App = () => {
     };
 
     return (
-        <div className={`min-h-screen w-screen relative flex items-center justify-center p-4 font-sans overflow-hidden`} style={backgroundStyle}>
+        <div className={`min-h-screen w-screen relative flex items-center justify-center p-4 font-sans overflow-hidden transition-colors duration-500`} style={backgroundStyle}>
             {/* Liquid Background Effect (now behind everything, on the main app div) */}
             <div className={`absolute inset-0 z-0`}></div>
 
